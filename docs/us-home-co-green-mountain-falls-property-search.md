@@ -1,0 +1,11 @@
+# Green Mountain Falls, CO Property Search & Records (Free)
+
+> Search 513 addresses in Green Mountain Falls, CO. Each one shows what the public record has: value, type and size. No account needed.
+
+## Highlights
+
+1. Search 513 addresses in Green Mountain Falls, CO. Each one shows what the public record has: value, type and size. No account needed.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/co/green-mountain-falls/property-search](https://www.aptologia.com/us/home/co/green-mountain-falls/property-search)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

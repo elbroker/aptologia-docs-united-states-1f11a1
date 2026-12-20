@@ -1,0 +1,14 @@
+# Spirit Lake, IA Housing Market & Home Prices (2026)
+
+> The typical home in Spirit Lake, IA is worth $215,100. Prices in Dickinson County are up 60% over five years. The typical rent is $911 a month.
+
+## What the data shows
+
+1. The typical home in Spirit Lake, IA is worth $215,100. Prices in Dickinson County are up 60% over five years. The typical rent is $911 a month.
+2. What is the typical home price in Spirit Lake, IA? The typical home in Spirit Lake, IA is worth $215,100. Prices in Dickinson County are up 60% over five years. The typical rent is $911 a month.
+3. Have home prices gone up in Spirit Lake, IA? Prices in Dickinson County are up 86% over ten years, through 2025. In 2025 alone they went up 7%.
+4. Is it expensive to buy in Spirit Lake, IA? A typical home costs 3.3 years of the typical household income. Across the U.S. it is 4.1.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/ia/spirit-lake/housing-market](https://www.aptologia.com/us/home/ia/spirit-lake/housing-market)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
